@@ -1,0 +1,62 @@
+{
+  "name": "AgendaKu – Agenda Sekretaris",
+  "short_name": "AgendaKu",
+  "description": "Agenda, catatan penting, keuangan, dan kalkulator anggaran untuk sekretaris.",
+  "lang": "id",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F6FF",
+  "theme_color": "#4F55E6",
+  "categories": [
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Agenda baru",
+      "short_name": "Agenda baru",
+      "url": "./index.html?aksi=agenda",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Keuangan",
+      "short_name": "Keuangan",
+      "url": "./index.html?aksi=keuangan",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
